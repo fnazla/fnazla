@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Fathima Nazla 👋
 
-<!--
-**fnazla/fnazla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ISTQB Certified Software Tester with a First-Class BSc (Hons) in Information Technology (Software Engineering).
 
-Here are some ideas to get you started:
+## Skills
+- Manual Testing
+- Test Case Design
+- Defect Reporting
+- Selenium WebDriver
+- TestNG
+- Postman
+- SQL
+- Java
+- Agile Methodologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+- Associate QA Engineer – Virtusa
+- Freelance Software Tester
+- Teaching Assistant (UK)
+
+## Currently
+Refreshing my QA skills and building a portfolio to return to the software testing industry.
